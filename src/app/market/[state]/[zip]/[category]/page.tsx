@@ -119,7 +119,7 @@ function ScoreBand({ page }: { page: SeoPage }) {
       {page.strongest_criterion && (
         <p style={{ fontSize: 13, color: c.sub, marginTop: 8 }}>
           ↑ Strongest: {page.strongest_criterion.replace(/_/g, " ")}
-          {page.weakest_criterion
+          {page.weakest_criterion && page.weakest_criterion !== "demand_context"
             ? ` · ↓ Weakest: ${page.weakest_criterion.replace(/_/g, " ")}`
             : ""}
         </p>

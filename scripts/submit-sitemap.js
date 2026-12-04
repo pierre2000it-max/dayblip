@@ -316,6 +316,16 @@ onThisDayPages.forEach(date => {
   urls.push(`https://www.dayblip.com/on-this-day/${date}`);
 });
 
+// Market-score pages: every page in src/data/seo-pages.json (url_path is the route).
+const marketPages = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "..", "src", "data", "seo-pages.json"), "utf8")
+);
+for (const page of marketPages) {
+  const url = `https://www.dayblip.com${page.url_path}`;
+  if (!urls.includes(url)) urls.push(url);
+}
+urls.push("https://www.dayblip.com/market");
+
 // ─────────────────────────────────────────────
 // CONSTANTS
 // ─────────────────────────────────────────────
