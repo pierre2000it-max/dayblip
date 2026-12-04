@@ -450,7 +450,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...countdownUrls,   // all holidays from holidays.json  (daily, 0.9)
     ...bornInUrls,      // born-in/1940 through born-in/2020 (monthly, 0.8)
     ...otdSpotlight,    // 16 indexed spotlight dates (weekly, 0.8)
-    ...marketUrls,      // 492 Ziplicit market-score pages (monthly, 0.7)
+    ...marketUrls,      // 504 Ziplicit market-score pages (monthly, 0.7)
 
     // COMPARE PAGES: hub only. All pair pages are noindex (Oct 2026).
     // ═══════════════════════════════════════════════════════════════════════
