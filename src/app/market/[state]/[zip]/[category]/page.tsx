@@ -135,7 +135,7 @@ function CtaBlock({ page }: { page: SeoPage }) {
       textAlign: "center", margin: "32px 0"
     }}>
       <p style={{ color: "#bfdbfe", fontSize: 13, margin: "0 0 6px" }}>
-        The full report includes the exact score, all 7 criteria, live competitor
+        The full report includes the exact score, all 6 scoring components, live competitor
         names and ratings, and an estimated revenue range.
       </p>
       <a
