@@ -252,6 +252,8 @@ export default function TrueHourlyWagePage() {
           </div>
           <MethodologyNote text="Divides annual compensation by total hours committed to work — including commute, preparation, and decompression time — then subtracts annualized work-related costs." />
           <RelatedTools tools={[
+            { emoji: "📖", title: "What Working From Home Is Worth", desc: "The money value of remote work, computed", href: "/blog/wfh-financial-value" },
+            { emoji: "📖", title: "How to Compare Job Offers", desc: "Look past salary to the full package", href: "/blog/how-to-compare-job-offers" },
             { emoji: "⏱️", title: "Overtime Pay Calculator", desc: "How much do you earn working extra hours?", href: "/finance/overtime-calculator" },
             { emoji: "💰", title: "Salary Negotiation Guide", desc: "How much to ask for + ready-to-use script", href: "/tools/salary-negotiation" },
             { emoji: "🏠", title: "WFH Savings Calculator", desc: "What is remote work really worth?", href: "/tools/wfh-calculator" },

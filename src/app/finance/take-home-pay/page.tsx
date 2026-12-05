@@ -480,6 +480,8 @@ export default function TakeHomePayPage() {
           <p className="text-xs text-[#a8a8b3]">Tax calculations are estimates for educational purposes. Does not include all deductions or credits. Use IRS.gov or a tax professional for exact figures.</p>
           <MethodologyNote text="Based on 2026 IRS federal tax brackets, FICA rates (6.2% Social Security, 1.45% Medicare), and 2026 state income tax brackets and standard deductions for a single filer, from the Tax Foundation's state tax tables. Married filing jointly doubles the thresholds." />
           <RelatedTools tools={[
+            { emoji: "📖", title: "What Your Paycheck Shows You", desc: "Every line on your pay stub, explained", href: "/blog/what-your-paycheck-shows-you" },
+            { emoji: "📖", title: "Does Moving States Save You Tax?", desc: "State income tax compared on real salaries", href: "/blog/moving-states-tax-savings" },
             { emoji: "🏛️", title: "No Tax on Overtime 2026", desc: "Calculate your overtime tax savings under new law", href: "/finance/overtime-tax" },
             { emoji: "🧾", title: "Paycheck Calculator", desc: "Exact net pay per period after all deductions", href: "/finance/paycheck-calculator" },
             { emoji: "📊", title: "Tax Bracket Calculator", desc: "Marginal vs effective tax rate", href: "/finance/tax-bracket" },

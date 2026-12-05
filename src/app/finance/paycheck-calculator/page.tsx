@@ -316,6 +316,8 @@ export default function PaycheckCalculatorPage() {
 
           <MethodologyNote text="Uses 2026 FICA rates, 2026 federal brackets and standard deduction (IRS Rev. Proc. 2025-32), and 2026 state income tax brackets and standard deductions for a single filer from the Tax Foundation. Married filing jointly doubles the state thresholds. Local taxes and state payroll taxes such as SDI are not included." />
           <RelatedTools tools={[
+            { emoji: "📖", title: "What Your Paycheck Shows You", desc: "Every line on your pay stub, explained", href: "/blog/what-your-paycheck-shows-you" },
+            { emoji: "📖", title: "How to Read Your W-2", desc: "What each box means and where to check it", href: "/blog/how-to-read-your-w2" },
             { emoji: "💰", title: "Take Home Pay Calculator", desc: "Annual take-home by state", href: "/finance/take-home-pay" },
             { emoji: "🏛️", title: "No Tax on Overtime 2026", desc: "Save on overtime under new law", href: "/finance/overtime-tax" },
             { emoji: "📊", title: "Tax Bracket Calculator", desc: "Marginal vs effective tax rate", href: "/finance/tax-bracket" },

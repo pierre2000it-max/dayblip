@@ -347,6 +347,8 @@ export default function RetirementSavingsPage() {
             title="Retirement Savings Calculator"
           />
           <RelatedTools tools={[
+            { emoji: "📖", title: "How Much Should You Have Saved by Age?", desc: "Benchmarks by age from the Fed's survey", href: "/blog/how-much-saved-by-age" },
+            { emoji: "📖", title: "What Is a Roth IRA?", desc: "Rules, limits, and who benefits most", href: "/blog/what-is-a-roth-ira" },
             { emoji: "🏖️", title: "FI Date Calculator", desc: "Find your financial independence date", href: "/tools/fi-date" },
             { emoji: "💵", title: "401k Calculator", desc: "Maximize your retirement contributions", href: "/finance/401k-calculator" },
             { emoji: "📊", title: "Compound Interest Calculator", desc: "Watch your money grow over time", href: "/finance/compound-interest" },

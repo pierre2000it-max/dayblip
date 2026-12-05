@@ -209,7 +209,7 @@ export default function WhatIsARothIraPage() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "How Much Should You Have Saved by Age?", href: "/blog/how-much-saved-by-age", description: "Benchmarks by age from the Fed's survey." }, { title: "What Is a High-Yield Savings Account?", href: "/blog/what-is-a-hysa", description: "How HYSAs work and whether to open one." }]} />
 
         <div className="mt-8 pt-8 border-t border-[#2d3748]">
           <p className="text-white font-semibold mb-4">Share this article</p>

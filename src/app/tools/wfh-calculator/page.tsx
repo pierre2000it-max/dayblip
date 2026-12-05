@@ -493,6 +493,7 @@ export default function WFHCalculatorPage() {
                 </div>
                 <MethodologyNote text="Uses AAA cost-per-mile data for vehicle costs, BLS Consumer Expenditure Survey for food and clothing estimates, and IRS standard mileage rates." />
                 <RelatedTools tools={[
+                  { emoji: "📖", title: "How to Compare Job Offers", desc: "Look past salary to the full package", href: "/blog/how-to-compare-job-offers" },
                   { emoji: "🌐", title: "Time Zone Converter", desc: "Convert time zones for remote teams", href: "/tools/timezone-converter" },
                   { emoji: "⏰", title: "True Hourly Wage", desc: "What does your job really pay per hour?", href: "/tools/true-hourly-wage" },
                   { emoji: "💰", title: "Salary Negotiation Guide", desc: "How much to ask for + ready-to-use script", href: "/tools/salary-negotiation" },

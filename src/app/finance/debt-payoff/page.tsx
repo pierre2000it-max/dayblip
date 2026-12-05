@@ -362,6 +362,8 @@ export default function DebtPayoffPage() {
             </>
           )}
           <RelatedTools tools={[
+            { emoji: "📖", title: "How to Build an Emergency Fund", desc: "How much to save and where to keep it", href: "/blog/how-to-build-emergency-fund" },
+            { emoji: "📖", title: "The True Cost of Minimum Payments", desc: "What paying the minimum really costs", href: "/blog/true-cost-of-minimum-payments" },
             { emoji: "💳", title: "Minimum Payment Calculator", desc: "The true cost of minimum payments", href: "/tools/minimum-payment" },
             { emoji: "📊", title: "Net Worth Calculator", desc: "Calculate your total net worth", href: "/finance/net-worth" },
             { emoji: "💯", title: "Financial Life Score", desc: "Rate your overall financial health", href: "/tools/financial-life-score" },

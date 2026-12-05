@@ -215,6 +215,7 @@ export default function OvertimeTaxPage() {
 
           <MethodologyNote text="Based on 2026 IRS federal tax brackets and FLSA overtime rate definition (1.5× regular pay for hours exceeding 40 per week)." />
           <RelatedTools tools={[
+            { emoji: "📖", title: "How to Read Your W-2", desc: "What each box means and where to check it", href: "/blog/how-to-read-your-w2" },
             { emoji: "💵", title: "Overtime Pay Calculator", desc: "Calculate gross overtime earnings", href: "/finance/overtime-calculator" },
             { emoji: "💰", title: "Take Home Pay Calculator", desc: "Your actual paycheck after all taxes", href: "/finance/take-home-pay" },
             { emoji: "📊", title: "Tax Bracket Calculator", desc: "Marginal vs effective tax rate", href: "/finance/tax-bracket" },

@@ -782,6 +782,8 @@ export default function JobOfferComparisonPage() {
       >
         <RelatedTools
           tools={[
+            { emoji: "📖", title: "How to Compare Job Offers", desc: "Look past salary to the full package", href: "/blog/how-to-compare-job-offers" },
+            { emoji: "📖", title: "What Working From Home Is Worth", desc: "The money value of remote work, computed", href: "/blog/wfh-financial-value" },
             {
               emoji: "💰",
               title: "Take Home Pay Calculator",
