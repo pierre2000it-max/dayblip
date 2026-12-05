@@ -350,6 +350,8 @@ export default function CompoundInterestPage() {
             📸 Download Your Result
           </button>
           <RelatedTools tools={[
+            { emoji: "📖", title: "What Is a High-Yield Savings Account?", desc: "How HYSAs work and whether to open one", href: "/blog/what-is-a-hysa" },
+            { emoji: "📖", title: "What Is a Roth IRA?", desc: "Rules, limits, and who benefits most", href: "/blog/what-is-a-roth-ira" },
             { emoji: "🏖️", title: "FI Date Calculator", desc: "When can you stop working?", href: "/tools/fi-date" },
             { emoji: "📈", title: "What If I Had Invested", desc: "See what any investment would be worth", href: "/finance/what-if-i-invested" },
             { emoji: "🐢", title: "Early vs Late Saver", desc: "The true cost of waiting to invest", href: "/tools/early-vs-late" },

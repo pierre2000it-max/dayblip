@@ -315,6 +315,8 @@ export default function FinancialLifeScorePage() {
           )}
 
           <RelatedTools tools={[
+            { emoji: "📖", title: "How to Build an Emergency Fund", desc: "How much to save and where to keep it", href: "/blog/how-to-build-emergency-fund" },
+            { emoji: "📖", title: "True Cost of Owning a Pet", desc: "Yearly and lifetime costs by pet type", href: "/blog/true-cost-of-owning-a-pet" },
             { emoji: "🆓", title: "FI Date Calculator", desc: "Find the exact date you could stop working", href: "/tools/fi-date" },
             { emoji: "🛡️", title: "Life Insurance Calculator", desc: "How much coverage do you actually need?", href: "/tools/life-insurance-calculator" },
             { emoji: "🧠", title: "Dayblip Daily", desc: "One financial puzzle every day", href: "/daily" },

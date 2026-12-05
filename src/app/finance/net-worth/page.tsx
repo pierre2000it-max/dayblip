@@ -314,6 +314,7 @@ export default function NetWorthPage() {
             title="Net Worth Calculator"
           />
           <RelatedTools tools={[
+            { emoji: "📖", title: "How Much Should You Have Saved by Age?", desc: "Benchmarks by age from the Fed's survey", href: "/blog/how-much-saved-by-age" },
             { emoji: "🏦", title: "FI Date Calculator", desc: "When can you stop working?", href: "/tools/fi-date" },
             { emoji: "💳", title: "Debt Payoff Calculator", desc: "Pay off debt faster", href: "/finance/debt-payoff" },
             { emoji: "💯", title: "Financial Life Score", desc: "Rate your financial health", href: "/tools/financial-life-score" },

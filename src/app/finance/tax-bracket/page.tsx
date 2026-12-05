@@ -226,6 +226,8 @@ export default function TaxBracketPage() {
           />
           <p className="text-xs text-[#a8a8b3]">Educational estimate only. Does not include credits, AMT, or other adjustments. Consult a tax professional or use IRS.gov for accurate calculations.</p>
           <RelatedTools tools={[
+            { emoji: "📖", title: "How to Read Your W-2", desc: "What each box means and where to check it", href: "/blog/how-to-read-your-w2" },
+            { emoji: "📖", title: "Does Moving States Save You Tax?", desc: "State income tax compared on real salaries", href: "/blog/moving-states-tax-savings" },
             { emoji: "🏛️", title: "No Tax on Overtime 2026", desc: "Calculate your overtime tax savings under new law", href: "/finance/overtime-tax" },
             { emoji: "📖", title: "How Tax Brackets Work", desc: "Marginal vs effective rate, with a worked example", href: "/blog/federal-tax-brackets-2026" },
             { emoji: "🧾", title: "Paycheck Calculator", desc: "Exact net pay per period after all deductions", href: "/finance/paycheck-calculator" },

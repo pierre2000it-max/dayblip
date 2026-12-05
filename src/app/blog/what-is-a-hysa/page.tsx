@@ -194,7 +194,7 @@ export default function WhatIsAHysaPage() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "How to Build an Emergency Fund", href: "/blog/how-to-build-emergency-fund", description: "How much to save and where to keep it." }, { title: "What Is a Roth IRA?", href: "/blog/what-is-a-roth-ira", description: "Rules, limits, and who benefits most." }]} />
 
         <div className="mt-8 pt-8 border-t border-[#2d3748]">
           <p className="text-white font-semibold mb-4">Share this article</p>

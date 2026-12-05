@@ -232,7 +232,7 @@ export default function HowToReadYourW2Page() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "What Your Paycheck Shows You", href: "/blog/what-your-paycheck-shows-you", description: "Every line on your pay stub, explained." }, { title: "Does Moving States Save You Tax?", href: "/blog/moving-states-tax-savings", description: "State income tax compared on real salaries." }]} />
 
         <div className="mt-8 pt-8 border-t border-[#2d3748]">
           <p className="text-white font-semibold mb-4">Share this article</p>

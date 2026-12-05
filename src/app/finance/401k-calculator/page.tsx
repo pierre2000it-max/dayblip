@@ -304,6 +304,7 @@ export default function FourOhOneKPage() {
             title="401(k) Calculator"
           />
           <RelatedTools tools={[
+            { emoji: "📖", title: "What Is a Roth IRA?", desc: "Rules, limits, and who benefits most", href: "/blog/what-is-a-roth-ira" },
             { emoji: "💰", title: "Retirement Savings", desc: "Are you on track?", href: "/finance/retirement-savings" },
             { emoji: "📈", title: "Compound Interest", desc: "Grow wealth over time", href: "/finance/compound-interest" },
             { emoji: "🏖️", title: "FI Date Calculator", desc: "When can you stop working?", href: "/tools/fi-date" },

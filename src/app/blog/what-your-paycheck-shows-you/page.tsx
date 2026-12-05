@@ -178,7 +178,7 @@ export default function WhatYourPaycheckShowsYouPage() {
           </Link>
         </div>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "How to Read Your W-2", href: "/blog/how-to-read-your-w2", description: "What each box means and where to check it." }, { title: "Does Moving States Save You Tax?", href: "/blog/moving-states-tax-savings", description: "State income tax compared on real salaries." }]} />
 
         <div className="mt-8 pt-8 border-t border-[#2d3748]">
           <p className="text-white font-semibold mb-4">Share this article</p>

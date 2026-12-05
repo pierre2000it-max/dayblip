@@ -269,7 +269,7 @@ export default function HowToCompareJobOffersPage() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "Does Moving States Save You Tax?", href: "/blog/moving-states-tax-savings", description: "State income tax compared on real salaries." }, { title: "What Your Paycheck Shows You", href: "/blog/what-your-paycheck-shows-you", description: "Every line on your pay stub, explained." }]} />
 
         <div style={{ borderTop: "1px solid #2a3f5f", paddingTop: "32px", marginTop: "32px" }}>
           <p className="text-white font-semibold mb-4">Share this article</p>

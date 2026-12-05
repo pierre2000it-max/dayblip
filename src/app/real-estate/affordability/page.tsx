@@ -130,6 +130,7 @@ export default function AffordabilityPage() {
             title="Home Affordability Calculator"
           />
           <RelatedTools tools={[
+            { emoji: "📖", title: "How Much House Can You Afford?", desc: "The 28/36 rule explained", href: "/blog/how-much-house-can-i-afford" },
             { emoji: "🏠", title: "Mortgage Calculator", desc: "Calculate payments", href: "/finance/mortgage-calculator" },
             { emoji: "📊", title: "Net Worth Calculator", desc: "Track your net worth", href: "/finance/net-worth" },
             { emoji: "🏡", title: "American Dream Calculator", desc: "Can you afford it?", href: "/tools/american-dream-calculator" },

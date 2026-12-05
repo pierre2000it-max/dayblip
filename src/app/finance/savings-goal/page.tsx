@@ -198,6 +198,8 @@ export default function SavingsGoalPage() {
               </div>
             </div>
           )}          <RelatedTools tools={[
+            { emoji: "📖", title: "What Is a High-Yield Savings Account?", desc: "How HYSAs work and whether to open one", href: "/blog/what-is-a-hysa" },
+            { emoji: "📖", title: "How to Build an Emergency Fund", desc: "How much to save and where to keep it", href: "/blog/how-to-build-emergency-fund" },
             { emoji: "📈", title: "Compound Interest", desc: "Grow wealth over time", href: "/finance/compound-interest" },
             { emoji: "🚨", title: "Emergency Fund", desc: "Build your safety net", href: "/finance/emergency-fund" },
             { emoji: "📊", title: "Net Worth Calculator", desc: "Track your net worth", href: "/finance/net-worth" },

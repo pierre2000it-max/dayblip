@@ -444,6 +444,7 @@ export default function FIDatePage() {
                   </a>
                 </div>
                 <RelatedTools tools={[
+                  { emoji: "📖", title: "How Much Should You Have Saved by Age?", desc: "Benchmarks by age from the Fed's survey", href: "/blog/how-much-saved-by-age" },
                   { emoji: "🛡️", title: "Life Insurance Calculator", desc: "How much coverage do you actually need?", href: "/tools/life-insurance-calculator" },
                   { emoji: "🏦", title: "Retirement Savings", desc: "Are you on track to retire?", href: "/finance/retirement-savings" },
                   { emoji: "💹", title: "Compound Interest", desc: "Watch your money grow over time", href: "/finance/compound-interest" },

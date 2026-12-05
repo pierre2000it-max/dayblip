@@ -217,7 +217,7 @@ export default function TrueCostOfOwningAPetPage() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "How to Build an Emergency Fund", href: "/blog/how-to-build-emergency-fund", description: "How much to save and where to keep it." }, { title: "What Is a High-Yield Savings Account?", href: "/blog/what-is-a-hysa", description: "How HYSAs work and whether to open one." }]} />
 
         <div style={{ borderTop: "1px solid #2a3f5f", paddingTop: "32px", marginTop: "32px" }}>
           <p className="text-white font-semibold mb-4">Share this article</p>

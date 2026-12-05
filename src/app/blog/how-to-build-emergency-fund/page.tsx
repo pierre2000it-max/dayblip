@@ -241,7 +241,7 @@ export default function HowToBuildEmergencyFundPage() {
 
         </article>
 
-        <RelatedTools tools={relatedTools} />
+        <RelatedTools tools={relatedTools} articles={[{ title: "What Is a High-Yield Savings Account?", href: "/blog/what-is-a-hysa", description: "How HYSAs work and whether to open one." }, { title: "The True Cost of Minimum Payments", href: "/blog/true-cost-of-minimum-payments", description: "What paying the minimum really costs." }]} />
 
         <div className="mt-8 pt-8 border-t border-[#2d3748]">
           <p className="text-white font-semibold mb-4">Share this article</p>
