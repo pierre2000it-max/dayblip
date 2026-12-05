@@ -43,6 +43,22 @@ export default function HealthPage() {
           </div>
         </div>
       </section>
+      <section className="bg-[#1a1a2e] px-6 py-14">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">What each calculator does</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Body numbers: the BMI, Body Fat, Calorie, and Macro calculators estimate a body mass index, a body fat percentage from tape measurements, daily calorie needs, and protein, carb, and fat targets. They use standard formulas and your inputs. They are estimates, and BMI in particular doesn't separate muscle from fat.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Daily habits: the Water Intake, Sleep, and Heart Rate Zones calculators turn your age, weight, or wake time into practical targets: how much to drink, which bedtimes line up with sleep cycles, and which heart rate ranges fit different kinds of exercise.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Long-term planning: Life Expectancy gives a statistical estimate from lifestyle inputs, Life Insurance Needs estimates how much coverage your household would need, and the Pregnancy Due Date calculator projects a due date from your last period or conception date.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Money and health: the Habit Cost and Alcohol Cost calculators show what a regular habit adds up to over months and years, so you can weigh it against other goals. They measure money only, not health effects.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related tools and guides</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+              <li><Link href="/finance/net-worth" className="text-[#e94560] hover:underline">Net Worth Calculator: see how habits and savings fit your whole picture</Link></li>
+              <li><Link href="/finance/compound-interest" className="text-[#e94560] hover:underline">Compound Interest Calculator: what a monthly habit cost could grow to if saved</Link></li>
+              <li><Link href="/blog/how-to-build-emergency-fund" className="text-[#e94560] hover:underline">How to Build an Emergency Fund: a buffer for medical bills and surprises</Link></li>
+              <li><Link href="/tools/life-insurance-calculator" className="text-[#e94560] hover:underline">Life Insurance Calculator: a fuller coverage estimate</Link></li>
+          </ul>
+        </div>
+      </section>
     </div>
   )
 }
