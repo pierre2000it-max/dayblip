@@ -39,6 +39,7 @@ export default function SportsCountdown({ event, faqItems }: SportsCountdownProp
     { slug: 'world-series', label: '⚾ World Series' },
     { slug: 'march-madness', label: '🏀 March Madness' },
     { slug: 'nba-finals', label: '🏀 NBA Finals' },
+    { slug: 'world-cup', label: '⚽ World Cup 2030' },
   ]
 
   return (
