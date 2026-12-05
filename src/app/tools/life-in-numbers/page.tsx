@@ -1,5 +1,6 @@
 "use client"
 import { US_DEBT_PER_SEC } from "@/data/usDebt"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -140,6 +141,22 @@ export default function LifeInNumbersPage() {
             { emoji: "💯", title: "Financial Life Score", desc: "Rate your financial health", href: "/tools/financial-life-score" },
           ]} />
 
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">How these numbers are calculated</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Every figure starts with one number: the seconds between your birth and right now. If you skip the birth time, the tool assumes midnight on your birth date, so the live counters can be off by up to a day.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The body statistics use fixed averages, not your own measurements. Heartbeats assume 70 beats a minute, breaths and blinks assume about 16 a minute, steps assume 8,000 a day, calories burned assume 2,000 a day, and sleep assumes one third of your life. Your real totals will differ.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The world statistics use rough global averages: about 4.44 births and 1.84 deaths per second. The US debt line multiplies the seconds since your birth by the current per-second growth rate used on this site, so it shows the debt added at today&apos;s pace, not the historical amount.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Treat the results as a fun way to see the scale of a lifetime. They are estimates built on averages.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/tools/time-wasted" className="text-[#e94560] hover:underline">Time Wasted Calculator: what your screen hours add up to</Link></li>
+            <li><Link href="/days-alive" className="text-[#e94560] hover:underline">Days Alive Calculator</Link></li>
+            <li><Link href="/life-progress" className="text-[#e94560] hover:underline">Life Progress: how far through the year and life you are</Link></li>
+            <li><Link href="/world-counters" className="text-[#e94560] hover:underline">World Counters: live global statistics</Link></li>
+          </ul>
         </div>
       </section>
     </div>

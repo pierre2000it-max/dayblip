@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -175,6 +176,22 @@ export default function MortgageByYearPage() {
             { emoji: "🏡", title: "Rent vs Buy", desc: "Should you rent or buy?", href: "/real-estate/rent-vs-buy" },
           ]} />
 
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">How the affordability figures are built</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The tool compares 12 benchmark years from 1970 to 2024. Each year uses a median home price, an average 30-year mortgage rate, and a median household income. These are rounded figures built into the tool, not a live data feed.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">For each year it assumes a 20% down payment and a 30-year fixed loan, then calculates the monthly principal and interest payment. Property tax, homeowners insurance, and mortgage insurance are not included, so real housing costs run higher than the payments shown.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The annual payment is divided by income to get a percentage. Under 28% is marked comfortable, 28% to 36% stretched, and above 36% unaffordable. The 28% line is the common front-end guideline lenders use.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The income-needed figures show the household income that would keep the payment at 28% for a 1990 purchase versus a 2024 purchase. Your own income is compared against the same payments.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/finance/mortgage-calculator" className="text-[#e94560] hover:underline">Mortgage Calculator: your exact payment, including PMI</Link></li>
+            <li><Link href="/blog/how-much-house-can-i-afford" className="text-[#e94560] hover:underline">How Much House Can You Afford?</Link></li>
+            <li><Link href="/blog/renting-vs-buying-2026" className="text-[#e94560] hover:underline">Renting vs Buying in 2026</Link></li>
+            <li><Link href="/real-estate/affordability" className="text-[#e94560] hover:underline">Home Affordability Calculator</Link></li>
+          </ul>
         </div>
       </section>
     </div>

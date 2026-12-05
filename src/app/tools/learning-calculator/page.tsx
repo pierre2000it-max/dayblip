@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -177,6 +178,21 @@ export default function LearningCalculatorPage() {
               ]} />
             </div>
           )}
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">How the hours are worked out</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Your practice time is minutes per day, converted to hours, times 7 days a week, times the weeks per year you practice, times the number of years. For example, 30 minutes a day for 50 weeks over 3 years comes to 525 hours.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Each skill in the list has an estimated number of hours to reach a beginner level, such as 40 hours for personal finance basics or 600 for conversational Spanish. The tool shows skills your total hours would cover, skills within 80% of the hours you need, and skills still further out.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The hour counts are rough estimates and assume steady, focused practice. Quality of instruction, prior experience, and the definition of a beginner level all change the real number.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/tools/time-wasted" className="text-[#e94560] hover:underline">Time Wasted Calculator</Link></li>
+            <li><Link href="/tools/life-in-numbers" className="text-[#e94560] hover:underline">Life in Numbers</Link></li>
+            <li><Link href="/tools/true-hourly-wage" className="text-[#e94560] hover:underline">True Hourly Wage</Link></li>
+            <li><Link href="/tools/career-timeline" className="text-[#e94560] hover:underline">Career Timeline</Link></li>
+          </ul>
         </div>
       </section>
     </div>
