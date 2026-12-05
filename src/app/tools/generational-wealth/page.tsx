@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -186,6 +187,22 @@ export default function GenerationalWealthPage() {
             { emoji: "📊", title: "Net Worth Calculator", desc: "Track your net worth", href: "/finance/net-worth" },
           ]} />
 
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">How the comparison works</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The calculator converts your parents&apos; net worth and income from their year into 2026 dollars, then compares them with yours. The conversion multiplies by the ratio of the 2026 price level to the price level in their year, using BLS annual average CPI-U figures.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The tool holds CPI values for 12 benchmark years from 1970 to 2024. If you enter a year between them, it uses the closest benchmark year, so the adjustment is approximate.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The result shows the dollar gap and the percentage difference in net worth, plus the income gap. A positive gap means you are ahead of your parents at the same life stage in real dollars.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">Inflation adjustment does not capture everything. Housing, tuition, and healthcare have not tracked general inflation, and family size and retirement balances differ across households. Educational estimate only, not financial advice.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/tools/generation-compare" className="text-[#e94560] hover:underline">Generation Comparison</Link></li>
+            <li><Link href="/tools/mortgage-by-year" className="text-[#e94560] hover:underline">Mortgage Affordability by Year</Link></li>
+            <li><Link href="/finance/inflation" className="text-[#e94560] hover:underline">Inflation Calculator</Link></li>
+            <li><Link href="/finance/net-worth" className="text-[#e94560] hover:underline">Net Worth Calculator</Link></li>
+          </ul>
         </div>
       </section>
     </div>

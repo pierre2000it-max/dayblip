@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -160,6 +161,21 @@ export default function PrivilegeCalculatorPage() {
             { emoji: "📅", title: "Life in Weeks", desc: "Visualize your life", href: "/tools/life-in-weeks" },
           ]} />
 
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">What this calculator does and does not measure</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The income step places your household income in one of six fixed bands, from the bottom 50% up to the top 1%. The cutoffs are rough, built into the tool, and not tied to a specific survey or year, so use them as a ballpark rather than an official ranking.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The 10 yes-or-no questions cover basics such as clean water, electricity, literacy, health insurance, internet, food today, and feeling safe. Your count is shown next to rounded global access figures, such as 91% of people with clean water and 67% with internet, to give a sense of scale.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">This is a reflection tool, not a measurement. It does not capture family, health, opportunity, or luck, and it does not rank you against other people. Nothing you enter is stored.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/tools/generational-wealth" className="text-[#e94560] hover:underline">Generational Wealth Calculator: you versus your parents</Link></li>
+            <li><Link href="/tools/generation-compare" className="text-[#e94560] hover:underline">Generation Comparison</Link></li>
+            <li><Link href="/finance/net-worth" className="text-[#e94560] hover:underline">Net Worth Calculator</Link></li>
+            <li><Link href="/tools/american-dream-calculator" className="text-[#e94560] hover:underline">American Dream Calculator</Link></li>
+          </ul>
         </div>
       </section>
     </div>

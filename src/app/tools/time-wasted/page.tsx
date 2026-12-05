@@ -1,4 +1,5 @@
 "use client"
+import Link from "next/link"
 import { useState, useEffect } from "react"
 import ShareButtons from "@/components/ShareButtons"
 import RelatedTools from "@/components/RelatedTools"
@@ -170,6 +171,22 @@ export default function TimeWastedPage() {
               ]} />
             </div>
           )}
+        </div>
+      </section>
+      <section className="bg-[#1a1a2e] px-6 py-12">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-4 text-2xl font-bold text-white">How the calculation works</h2>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The calculator adds your daily hours across social media, TV, gaming, browsing, and anything else you enter, then multiplies by 365 days and the number of years you pick. That gives total hours. Dividing by 24 gives days, and dividing days by 30.44 gives months.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The share of waking hours assumes 16 waking hours a day: your total hours divided by 16 hours times 365 times the years. If you sleep more or less than 8 hours, the percentage shifts.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The skill match compares your total hours to a built-in list of rough hours needed to reach a beginner level, such as 40 hours for personal finance basics or 600 for conversational Spanish. It shows the largest skill your hours would cover. Those hour counts are estimates, and real learning time varies by person.</p>
+          <p className="mb-4 text-[#a8a8b3] leading-relaxed">The tool does not judge how you spend your time. Rest and entertainment have value. The point is to see the total so you can decide on purpose.</p>
+          <h3 className="mb-2 mt-6 text-lg font-bold text-white">Related</h3>
+          <ul className="list-disc space-y-1 pl-5 text-[#a8a8b3]">
+            <li><Link href="/tools/learning-calculator" className="text-[#e94560] hover:underline">Learning Calculator: what you could learn in the time you have</Link></li>
+            <li><Link href="/tools/life-in-numbers" className="text-[#e94560] hover:underline">Life in Numbers</Link></li>
+            <li><Link href="/tools/true-hourly-wage" className="text-[#e94560] hover:underline">True Hourly Wage: what your time is worth at work</Link></li>
+            <li><Link href="/blog/how-to-build-emergency-fund" className="text-[#e94560] hover:underline">How to Build an Emergency Fund</Link></li>
+          </ul>
         </div>
       </section>
     </div>
