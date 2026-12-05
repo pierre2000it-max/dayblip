@@ -31,6 +31,13 @@ const SPORTS = [
     date: '~June 5, 2027',
     confirmed: false,
   },
+  {
+    slug: 'world-cup',
+    emoji: '⚽',
+    name: 'FIFA World Cup 2030',
+    date: 'June 13, 2030 (not final)',
+    confirmed: false,
+  },
 ]
 
 // ── Holidays (slugs that exist in holidays.json) ─────────────────────────────

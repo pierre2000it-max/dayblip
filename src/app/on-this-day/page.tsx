@@ -130,6 +130,28 @@ export default function OnThisDayLandingPage() {
           </div>
         </div>
       </section>
+      {/* Browse every date */}
+      <section className="bg-[#16213e] px-6 py-14">
+        <div className="mx-auto max-w-[800px]">
+          <h2 className="mb-2 text-center text-xl font-bold text-white">Browse Every Date</h2>
+          <p className="mb-6 text-center text-sm text-[#a8a8b3]">Pick a month, then a day, to see what happened in history on that date.</p>
+          <div className="space-y-3">
+            {MONTHS.map((m, mi) => (
+              <details key={m} className="rounded-xl border border-[#0f3460] bg-[#1a1a2e] p-4">
+                <summary className="cursor-pointer font-semibold text-white">{m}</summary>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {Array.from({ length: daysInMonth(mi + 1) }, (_, i) => i + 1).map(d => (
+                    <Link key={d} href={`/on-this-day/${MONTH_SLUGS[mi]}-${d}`}
+                      className="rounded-md border border-[#0f3460] px-3 py-1 text-sm text-[#a8a8b3] hover:border-[#e94560] hover:text-white">
+                      {d}
+                    </Link>
+                  ))}
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   )
 }
