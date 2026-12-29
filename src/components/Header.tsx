@@ -30,7 +30,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-6 xl:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -53,7 +53,7 @@ export default function Header() {
 
         {/* Hamburger */}
         <button
-          className="flex flex-col gap-1.5 md:hidden"
+          className="flex flex-col gap-1.5 xl:hidden"
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-label="Toggle menu"
         >
@@ -65,7 +65,7 @@ export default function Header() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <nav className="border-t border-[#e94560]/30 bg-[#1a1a2e] md:hidden">
+        <nav className="border-t border-[#e94560]/30 bg-[#1a1a2e] xl:hidden">
           {navLinks.map((link) => (
             <Link
               key={link.href}
