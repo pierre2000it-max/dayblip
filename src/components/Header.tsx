@@ -24,6 +24,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
         {/* Logo */}
         <Link href="/" className="text-2xl font-bold">
+          <span aria-hidden="true" className="mr-2 inline-block h-10 w-10 align-middle" style={{ backgroundImage: "url('/Dayblip-logo.png')", backgroundSize: "88px 88px", backgroundPosition: "-24px -9px" }} />
           <span className="text-white">day</span>
           <span className="text-[#e94560]">blip</span>
         </Link>
