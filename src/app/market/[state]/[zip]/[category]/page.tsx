@@ -55,7 +55,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
   if (!page) return { title: "Market Score — Dayblip" };
   return {
-    title: `${page.headline} — Dayblip`,
+    title: `${page.category_display} Market Score in ZIP ${page.zip} | Dayblip`,
+    alternates: { canonical: `/market/${page.state}/${page.zip}/${page.category_slug}` },
     description: marketDescription(page.zip, page.state_name, page.category_display, page.band_low, page.band_high),
   };
 }

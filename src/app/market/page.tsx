@@ -17,7 +17,7 @@ const pages = seoPages as SeoPage[];
 
 const TITLE = "Local Market Scores by City & Category — Dayblip";
 const DESC =
-  "Real market viability scores for local service businesses across US cities — auto detailing, lawn care, cleaning, pressure washing, and more. Powered by Ziplicit.";
+  "Compare local market scores by ZIP code for auto detailing, lawn care, cleaning and other services across the US. Powered by Ziplicit.";
 
 export const metadata: Metadata = {
   title: TITLE,

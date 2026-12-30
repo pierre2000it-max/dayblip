@@ -25,7 +25,7 @@ const CONCURRENCY = Number(flag("concurrency", "8"))
 const UA = "Dayblip-LiveCheck/1.0 (+https://www.dayblip.com)"
 
 const decode = (s) =>
-  s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim()
+  s.replace(/&quot;/g, '"').replace(/&#(?:39|x27);/gi, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").trim()
 
 async function fetchText(url) {
   const res = await fetch(url, { headers: { "user-agent": UA }, redirect: "manual" })
