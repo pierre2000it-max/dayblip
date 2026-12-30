@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import seoPages from "@/data/seo-pages.json";
 import { marketDescription } from "@/lib/metaDescriptions";
+import { marketContext } from "@/lib/marketDensity";
 
 interface SeoPage {
   zip: string;
@@ -55,7 +56,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
   if (!page) return { title: "Market Score — Dayblip" };
   return {
-    title: `${page.headline} — Dayblip`,
+    title: `${page.category_display} Market Score in ZIP ${page.zip} | Dayblip`,
+    alternates: { canonical: `/market/${page.state}/${page.zip}/${page.category_slug}` },
     description: marketDescription(page.zip, page.state_name, page.category_display, page.band_low, page.band_high),
   };
 }
@@ -215,7 +217,7 @@ export default function MarketPage({ params }: Props) {
       </p>
     ),
     locationContext: <Paragraph text={page.location_context} />,
-    marketContext: <Paragraph text={page.market_context} />,
+    marketContext: <Paragraph text={marketContext(page)} />,
     whatItMeans: (
       <>
         <h2 style={{ fontSize: 18, fontWeight: 700, margin: "32px 0 12px", color: "#ffffff" }}>

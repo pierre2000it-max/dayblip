@@ -1,4 +1,9 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "fix/live-site-market-metadata": false
+    }
+  },
   "framework": "nextjs",
   "buildCommand": "npm run build",
   "installCommand": "npm install",
