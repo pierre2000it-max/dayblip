@@ -33,11 +33,11 @@ export function jobPairDescription(a: string, aNat: number, b: string, bNat: num
 
 export function marketDescription(zip: string, stateName: string, category: string, low: number, high: number): string {
   return pickMeta([
-    `Is ZIP ${zip} in ${stateName} a good market for ${category}? Market score range ${low}-${high} from 7 criteria. Free — no signup required.`,
-    `ZIP ${zip}, ${stateName}: market score ${low}-${high} for ${category} businesses, based on 7 criteria. Free — no signup required.`,
-    `${category} market score for ZIP ${zip} in ${stateName}: ${low}-${high}, from 7 weighted criteria. Free — no signup required.`,
-    `${category} in ZIP ${zip}, ${stateName}: score range ${low}-${high} across 7 market criteria. Free market check, no signup required.`,
-    `${category} in ZIP ${zip}, ${stateName}: market score range ${low}-${high} across 7 criteria. Free market check from Dayblip, no signup or email.`,
+    `Is ZIP ${zip} in ${stateName} a good market for ${category}? Market score range ${low}-${high} from 6 criteria. Free — no signup required.`,
+    `ZIP ${zip}, ${stateName}: market score ${low}-${high} for ${category} businesses, based on 6 criteria. Free — no signup required.`,
+    `${category} market score for ZIP ${zip} in ${stateName}: ${low}-${high}, from 6 weighted criteria. Free — no signup required.`,
+    `${category} in ZIP ${zip}, ${stateName}: score range ${low}-${high} across 6 market criteria. Free market check, no signup required.`,
+    `${category} in ZIP ${zip}, ${stateName}: market score range ${low}-${high} across 6 criteria. Free market check from Dayblip, no signup or email.`,
   ])
 }
 

@@ -25,5 +25,6 @@ test("each ZIP and service has a unique self-canonical and valid metadata", asyn
     expect(result.title, path).toContain(zip);
     expect(String(result.title).length, path).toBeLessThanOrEqual(60);
     checkDescription(result.description);
+    expect(result.description, path).toMatch(/\b6 (?:weighted |market )?criteria\b/);
   }
 });

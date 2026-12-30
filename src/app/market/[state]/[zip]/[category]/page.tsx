@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import seoPages from "@/data/seo-pages.json";
 import { marketDescription } from "@/lib/metaDescriptions";
+import { marketContext } from "@/lib/marketDensity";
 
 interface SeoPage {
   zip: string;
@@ -216,7 +217,7 @@ export default function MarketPage({ params }: Props) {
       </p>
     ),
     locationContext: <Paragraph text={page.location_context} />,
-    marketContext: <Paragraph text={page.market_context} />,
+    marketContext: <Paragraph text={marketContext(page)} />,
     whatItMeans: (
       <>
         <h2 style={{ fontSize: 18, fontWeight: 700, margin: "32px 0 12px", color: "#ffffff" }}>
